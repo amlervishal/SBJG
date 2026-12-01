@@ -1,3 +1,22 @@
+/* ========================================================================= */
+/*	Footer copyright year: always show the current year.
+/*	The HTML holds a static fallback year for browsers without JavaScript.
+/* ========================================================================= */
+(function () {
+  function setCopyrightYear() {
+    var year = String(new Date().getFullYear());
+    var els = document.querySelectorAll('.copyright-year');
+    for (var i = 0; i < els.length; i++) {
+      els[i].textContent = year;
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setCopyrightYear);
+  } else {
+    setCopyrightYear();
+  }
+})();
+
 (function ($) {
   'use strict';
 
@@ -227,3 +246,4 @@ function highlight() {
 $("document").ready(function() {
   $('.btn-01').click(highlight);
 })
+
