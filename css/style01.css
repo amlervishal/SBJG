@@ -419,12 +419,12 @@ a {
 }
 
 .bg-1 {
-  background-image: url('/images/slider/alta-lic-slider.jpg');
+  background-image: url('/images/slider/alta-lic-slider.webp');
   background-position: top center;
 } 
 
 .bg-2 {
-  background-image: url('/images/slider/p-foquets-slider.jpg');
+  background-image: url('/images/slider/p-foquets-slider.webp');
   background-position: top center;
 } 
 
@@ -434,7 +434,7 @@ a {
 } 
 
 .bg-4 {
-  background-image: url('/images/slider/p-trinity-slider.jpg');
+  background-image: url('/images/slider/p-trinity-slider.webp');
   background-position: top center;
 } 
 
@@ -449,7 +449,7 @@ a {
 } 
 
 .bg-7 {
-  background-image: url('/images/slider/p-morganparc-slider.jpg');
+  background-image: url('/images/slider/p-morganparc-slider.webp');
   background-position: top center;
 } 
 
@@ -457,31 +457,31 @@ a {
 
 @media (max-width: 500px) {
   .bg-1 {
-    background-image: url('/images/slider/alta-lic-m.jpg');
+    background-image: url('/images/slider/alta-lic-m.webp');
   } 
 
   .bg-2 {
-    background-image: url('/images/slider/p-foquets-m.jpg');
+    background-image: url('/images/slider/p-foquets-m.webp');
   } 
   
   .bg-3 {
-    background-image: url('/images/slider/slider-1-m.jpg');
+    background-image: url('/images/slider/slider-1-m.webp');
   } 
   
   .bg-4 {
-    background-image: url('/images/slider/p-trinity-m.jpg');
+    background-image: url('/images/slider/p-trinity-m.webp');
   } 
   
   .bg-5 {
-    background-image: url('/images/slider/slider-2-m.jpg');
+    background-image: url('/images/slider/slider-2-m.webp');
   } 
   
   .bg-6 {
-    background-image: url('/images/slider/slider-3-m.jpg');
+    background-image: url('/images/slider/slider-3-m.webp');
   } 
 
   .bg-7 {
-    background-image: url('/images/slider/p-morganparc-m.jpg');
+    background-image: url('/images/slider/p-morganparc-m.webp');
   } 
 
   }
