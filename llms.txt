@@ -382,19 +382,25 @@ New 9-story, mixed-use building containing 82 supportive housing units for homel
 - **Year:** 2021
 - **Client:** Georgica Green Ventures, LLC
 - **Services:** Architectural Design
+- **Size:** 82,305 sf, 74 units
 - **Categories:** Residential
 - **Project page:** https://www.sbjgroup.com/p-laurel.html
 
 The project consists of eight new 2-story multifamily buildings with an affordable housing development, sited in a similar fashion as the existing site plan, for a total of 74 apartments. The multifamily buildings will be constructed of wood-framed modular units constructed off-site and delivered for installation on-site. The site will be demolished and installed in phases to accommodate the existing families within the community during construction. A 2-story wood framed community building built on-site will center the development. The project is developed by Georgica Green Ventures in conjunction with the North Hempstead Housing Authority and New York State Homes and Community Renewal program.
 
-### Riverhead
+### Riverview Lofts
 
 - **Location:** Riverhead, NY
-- **Year:** 2021
+- **Year:** 2020
 - **Client:** Georgica Green Ventures, LLC
 - **Services:** Architectural Design
+- **Size:** 116 residential units
 - **Categories:** Residential
 - **Project page:** https://www.sbjgroup.com/p-riverhead.html
+
+Riverview is a 5-story new construction mixed-use building designed for workforce housing. The building is located in historic downtown Riverhead and consists of 116 residential units on floors two through four. The first floor contains 3 retail spaces, one of which overlooks the Peconic River with a terrace for outdoor dining, and amenity spaces for the residents include a fitness room, lounge/library and children’s play room. Residential units are a mix of studios, and 1- and 2-bedroom units. On-site parking of 54 spaces is provided.
+
+With the building situated in downtown Riverhead, the design of the exterior of the building contemplated the context of its surrounding historic brick clad buildings. Bricks of two colors in an alternating rhythm were used to clad the building. Casement windows are surrounded by a frame trim on the outside. The top of the building has an articulated coping. The residential entrance is marked by a glass and steel canopy along McDermott Street. Funding by NYS HCR.
 
 ### 222 West 80th Street
 
@@ -516,6 +522,7 @@ The project is anticipated to be LEED certified.
 
 - **Location:** Brooklyn, NY
 - **Year:** 2010 - 2020
+- **Client:** Murray Dweck
 - **Services:** Architectural Design
 - **Categories:** Residential
 - **Project page:** https://www.sbjgroup.com/p-avenueu.html
@@ -758,6 +765,7 @@ The conversion and expansion of an existing manufacturing building into a 4-stor
 ### Equality Charter School
 
 - **Location:** Bronx, NY
+- **Year:** Estimated 2026-2027
 - **Client:** Barone Management
 - **Services:** Architectural Design, Interior Design
 - **Size:** 64,000 gsf
@@ -769,6 +777,7 @@ A new charter school to house both an elementary and high school program. SBJG d
 ### Forte Prep Charter School
 
 - **Location:** Elmhurst, NY
+- **Year:** 2026
 - **Client:** Apex Development Group LLC
 - **Services:** Architectural Design
 - **Size:** 59,000 gsf
@@ -915,6 +924,7 @@ This project consisted in the conversion of nineteenth century mills into 146 fe
 - **Location:** Manhattan, NYC
 - **Year:** 1974
 - **Services:** Architectural Design, Historic Preservation
+- **Size:** 150 units
 - **Categories:** Commercial, Civic & Cultural, Historic Preservation & Adaptive Reuse
 - **Project page:** https://www.sbjgroup.com/p-castironbldg.html
 
@@ -927,6 +937,8 @@ This project, completed in 1974, was the first to demonstrate that a cast-iron b
 ### Bankers Trust Building
 
 - **Location:** 14 Wall Street, Manhattan, NYC
+- **Year:** 1974, 2013
+- **Client:** IBE Trading Co.
 - **Services:** Historic Preservation
 - **Categories:** Historic Preservation & Adaptive Reuse
 - **Project page:** https://www.sbjgroup.com/p-bankerstrust.html
@@ -1008,6 +1020,8 @@ Renovation of 6-story mercantile building constructed in 1868 located in the Tri
 - **Size:** 18,000 gsf
 - **Categories:** Commercial, Civic & Cultural, Interior Design
 - **Project page:** https://www.sbjgroup.com/p-brooklynbusinesscenter.html
+
+Award-winning $6,500,000 interior renovation of 18,000 sf of space at 210 Joralemon Street, Brooklyn, for the NYC Department of Finance, which included customer service desks, waiting areas, office space and hearing rooms.
 
 ### Cyclone Bagels
 

@@ -465,7 +465,7 @@ a {
   } 
   
   .bg-3 {
-    background-image: url('/images/slider/slider-1-m.jpg');
+    background-image: url('/images/slider/slider-1-m.webp');
   } 
   
   .bg-4 {
@@ -477,11 +477,11 @@ a {
   } 
   
   .bg-6 {
-    background-image: url('/images/slider/slider-3-m.jpg');
+    background-image: url('/images/slider/slider-3-m.webp');
   } 
 
   .bg-7 {
-    background-image: url('/images/slider/p-morganparc-m.jpg');
+    background-image: url('/images/slider/p-morganparc-m.webp');
   } 
 
   }

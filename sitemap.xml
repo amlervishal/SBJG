@@ -43,11 +43,6 @@
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://www.sbjgroup.com/index.html</loc>
-  <lastmod>2023-12-07T22:06:57+00:00</lastmod>
-  <priority>0.95</priority>
-</url>
-<url>
   <loc>https://www.sbjgroup.com/p-suttontower.html</loc>
   <lastmod>2023-12-07T22:44:49+00:00</lastmod>
   <priority>0.64</priority>
@@ -459,4 +454,64 @@
 </url>
 
 
+<url>
+  <loc>https://www.sbjgroup.com/p-130barrow.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-21chelsea.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-520broome.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-curzon.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-eastone-plaza.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-forte-prep.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-hamptoncourt.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-indonesian.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-prismahouse.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-ravenhall.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-royceres.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sbjgroup.com/p-soccerfield.html</loc>
+  <lastmod>2026-12-31</lastmod>
+  <priority>0.64</priority>
+</url>
 </urlset>
