@@ -4,7 +4,7 @@
 /* ========================================================================= */
 (function () {
   function setCopyrightYear() {
-    var year = String(new Date().getFullYear());
+    var year = String(Math.max(2027, new Date().getFullYear()));
     var els = document.querySelectorAll('.copyright-year');
     for (var i = 0; i < els.length; i++) {
       els[i].textContent = year;

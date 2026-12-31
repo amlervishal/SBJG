@@ -47,7 +47,13 @@
   <!-- Basic Page Needs
   ================================================== -->
   <meta charset="utf-8">
-  <title>SBJ Group | Architects & Interior Designers</title>
+  <title>Careers | SBJ Group</title>
+  <meta name="description" content="Apply to join SBJ Group, an architecture and interior design firm at 381 Park Avenue South in New York. Send your resume and portfolio.">
+  <link rel="canonical" href="https://www.sbjgroup.com/careers.php">
+  <meta property="og:title" content="Careers | SBJ Group">
+  <meta property="og:description" content="Apply to join SBJ Group, an architecture and interior design firm at 381 Park Avenue South in New York. Send your resume and portfolio.">
+  <meta property="og:url" content="https://www.sbjgroup.com/careers.php">
+  <meta property="og:type" content="website">
 
   <!-- Mobile Specific Metas
   ================================================== -->

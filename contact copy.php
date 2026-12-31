@@ -38,6 +38,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name="robots" content="noindex">
 
   <!-- Basic Page Needs
   ================================================== -->
